@@ -143,7 +143,7 @@ public class OpenBankHomeTest extends GenericTest<OpenBankHomePage> {
 
     }
 
-
+    @Test
     public void verifyVisiblePassport() {
         controller.openHome();
         controller.clickAreaBtn();
